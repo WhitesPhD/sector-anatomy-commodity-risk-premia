@@ -1,0 +1,297 @@
+# Characteristics: category, description, short name and source.
+#
+# One entry per characteristic built by 02_build_characteristics.py, keyed by its panel key and
+# listed in the order of the characteristics table. `short` is the name under which the tables
+# and figures show the characteristic; `source` is the BibTeX key of the reference for its
+# construction.
+
+mkt_beta:
+  category: Fundamental
+  description: "market beta"
+  short: mkt_beta
+  source: fama1973risk
+usd_beta:
+  category: Fundamental
+  description: "USD beta"
+  short: usd_beta
+  source: szymanowska2014anatomy
+infl_beta:
+  category: Fundamental
+  description: "inflation beta"
+  short: infl_beta
+  source: szymanowska2014anatomy
+value:
+  category: Fundamental
+  description: "value"
+  short: value
+  source: asness2013value
+basis:
+  category: Fundamental
+  description: "basis"
+  short: basis
+  source: erb2006strategic
+basis_mom:
+  category: Fundamental
+  description: "basis momentum"
+  short: basis_mom
+  source: boons2019basis
+rel_basis:
+  category: Fundamental
+  description: "relative basis"
+  short: rel_basis
+  source: gu2019relative
+hedging_press:
+  category: Fundamental
+  description: "hedging pressure"
+  short: hedge_press
+  source: basu2013capturing
+spec_pressure:
+  category: Fundamental
+  description: "speculative pressure"
+  short: spec_press
+  source: fan2020speculative
+abn_turn:
+  category: Trading frictions
+  description: "abnormal turnover"
+  short: abn_turn
+  source: connolly2003momentum
+volume:
+  category: Trading frictions
+  description: "trading volume"
+  short: volume
+  source: chordia2001trading
+turnover:
+  category: Trading frictions
+  description: "turnover"
+  short: turnover
+  source: amihud1986asset
+de_trend_turn:
+  category: Trading frictions
+  description: "de-trended turnover"
+  short: de_trend_turn
+  source: chen2001forecasting
+vol_trend:
+  category: Trading frictions
+  description: "volume trend"
+  short: vol_trend
+  source: gallant1992stock
+vol_vola:
+  category: Trading frictions
+  description: "volume volatility"
+  short: vol_vola
+  source: chordia2001trading
+coefvar_turn:
+  category: Trading frictions
+  description: "coeff. of variation of turnover"
+  short: coefvar_turn
+  source: chordia2001trading
+coefvar_vol:
+  category: Trading frictions
+  description: "coeff. of variation of dollar volume"
+  short: coefvar_vol
+  source: chordia2001trading
+growth_oi:
+  category: Trading frictions
+  description: "growth rate open interest"
+  short: growth_oi
+  source: hong2012does
+CAPM_alpha:
+  category: Trading frictions
+  description: "CAPM alpha"
+  short: capm_alpha
+  source: fama1973risk
+illiq:
+  category: Trading frictions
+  description: "illiquidity"
+  short: illiq
+  source: amihud2002illiquidity
+zero_days:
+  category: Trading frictions
+  description: "zero trading days"
+  short: zero_days
+  source: liu2006liquidity
+net_trading:
+  category: Trading frictions
+  description: "net trading"
+  short: net_trading
+  source: kang2020tale
+idio_vol:
+  category: Trading frictions
+  description: "idiosyncratic volatility"
+  short: idio_vol
+  source: ali2003arbitrage
+idio_skew:
+  category: Trading frictions
+  description: "idiosyncratic skewness"
+  short: idio_skew
+  source: yao2019idiosyncratic
+info_discret:
+  category: Trading frictions
+  description: "information discreteness"
+  short: info_discret
+  source: huang2022frog
+mom_high_vol:
+  category: Trading frictions
+  description: "momentum high volume"
+  short: mom_high_vol
+  source: lee2000price
+mom_2_1:
+  category: Past performance
+  description: "short-term reversal"
+  short: mom_2_1
+  source: cheng2017short
+mom_3:
+  category: Past performance
+  description: "momentum 3 mths."
+  short: mom_3
+  source: miffre2007momentum
+mom_6:
+  category: Past performance
+  description: "momentum 6 mths."
+  short: mom_6
+  source: miffre2007momentum
+mom_9:
+  category: Past performance
+  description: "momentum 9 mths."
+  short: mom_9
+  source: miffre2007momentum
+mom_12:
+  category: Past performance
+  description: "momentum 12 mths."
+  short: mom_12
+  source: miffre2007momentum
+mom_12_7:
+  category: Past performance
+  description: "momentum 12 mths. to 7 mths."
+  short: mom_12_7
+  source: Novy.2012
+mom_24:
+  category: Past performance
+  description: "momentum 24 mths."
+  short: mom_24
+  source: miffre2007momentum
+mom_36:
+  category: Past performance
+  description: "momentum 36 mths."
+  short: mom_36
+  source: miffre2007momentum
+mom_60:
+  category: Past performance
+  description: "momentum 60 mths."
+  short: mom_60
+  source: miffre2007momentum
+lt_reversal:
+  category: Past performance
+  description: "long term reversal"
+  short: lt_reversal
+  source: debondt1985does
+seasonality:
+  category: Past performance
+  description: "seasonality"
+  short: season
+  source: heston2008seasonality
+weeks_52high:
+  category: Past performance
+  description: "52-week high"
+  short: weeks_52w
+  source: george2004week
+chg_6m_mom:
+  category: Past performance
+  description: "change 6m momentum"
+  short: chg_6m_mom
+  source: gettleman2006acceleration
+resid_mom_6m:
+  category: Past performance
+  description: "residual momentum 6 mths."
+  short: resid_mom_6m
+  source: blitz2011residual
+resid_mom_12m:
+  category: Past performance
+  description: "residual momentum 12 mths."
+  short: resid_mom_12m
+  source: blitz2011residual
+skew:
+  category: Downside risk and volatility
+  description: "skewness"
+  short: skew
+  source: amaya2015does
+kurtosis:
+  category: Downside risk and volatility
+  description: "kurtosis"
+  short: kurtosis
+  source: amaya2015does
+volatility:
+  category: Downside risk and volatility
+  description: "volatility"
+  short: volatility
+  source: schneider2020low
+co_skew:
+  category: Downside risk and volatility
+  description: "co-skewness"
+  short: co_skew
+  source: harvey2000conditional
+co_kurt:
+  category: Downside risk and volatility
+  description: "co-kurtosis"
+  short: co_kurt
+  source: dittmar2002nonlinear
+coefvar:
+  category: Downside risk and volatility
+  description: "coeff. of variation"
+  short: coefvar
+  source: szymanowska2014anatomy
+semi_dev:
+  category: Downside risk and volatility
+  description: "semi deviation"
+  short: semi_dev
+  source: ""
+bab:
+  category: Downside risk and volatility
+  description: "betting against beta"
+  short: bab
+  source: frazzini2014betting
+bac:
+  category: Downside risk and volatility
+  description: "betting against correlation"
+  short: bac
+  source: asness2020betting
+dimson_beta:
+  category: Downside risk and volatility
+  description: "dimson beta"
+  short: dimson
+  source: dimson1979risk
+downside_beta:
+  category: Downside risk and volatility
+  description: "downside beta"
+  short: down_beta
+  source: ang2006downside
+system_tail_risk:
+  category: Downside risk and volatility
+  description: "systematic tail risk"
+  short: syst_tail_risk
+  source: vanoordt2016systematic
+tail_risk:
+  category: Downside risk and volatility
+  description: "tail risk"
+  short: tail_risk
+  source: kelly2014tail
+VaR_CF:
+  category: Downside risk and volatility
+  description: "Cornish-Fisher VaR"
+  short: var_cf
+  source: fuss2010predictive
+vix_beta:
+  category: Downside risk and volatility
+  description: "VIX beta"
+  short: vix_beta
+  source: ang2009high
+mkt_corr:
+  category: Downside risk and volatility
+  description: "market correlation"
+  short: mkt_correl
+  source: pollet2010average
+delay:
+  category: Downside risk and volatility
+  description: "delay"
+  short: delay
+  source: lin2014price

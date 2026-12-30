@@ -1,0 +1,184 @@
+names_lst:
+  - Brent Crude Oil
+  - Gasoline
+  - WTI Crude Oil
+  - Heating Oil
+  - Natural Gas
+  - Propane
+  - Unlead. Gasoline
+  - Canola
+  - Palm Oil
+  - Butter
+  - Cheese
+  - Oats
+  - Rough Rice
+  - Corn
+  - Soybean Meal
+  - Soybean Oil
+  - Soybeans
+  - Wheat (SRW)
+  - Wheat (HRW)
+  - Barley
+  - Cottonseed
+  - Feeder Cattle
+  - Lean Hogs
+  - Live Cattle
+  - Pork Bellies
+  - Aluminium
+  - Cobalt
+  - Copper
+  - Gold
+  - Palladium
+  - Platinum
+  - Silver
+  - Iron Ore
+  - Lead
+  - Nickel
+  - Tin
+  - Zinc
+  - Cocoa
+  - Coffee
+  - Cotton
+  - Orange Juice
+  - Sugar
+  - Ethanol
+  - Lumber
+  - Milk
+  - Rubber
+bbg_ticker_lst:
+  - CO
+  - QS
+  - CL
+  - HO
+  - NG
+  - PN
+  - XB
+  - RS
+  - KO
+  - V6
+  - CHE
+  - O
+  - RR
+  - C 
+  - SM
+  - BO
+  - S
+  - W
+  - KW
+  - FU
+  - C7
+  - FC
+  - LH
+  - LC
+  - PB
+  - LA
+  - CVT
+  - HG
+  - GC
+  - PA
+  - PL
+  - SI
+  - SCO
+  - LL
+  - LN
+  - LT
+  - LX
+  - CC
+  - KC
+  - CT
+  - JO
+  - SB
+  - DL
+  - LB
+  - DA
+  - JN
+sector_lst:
+  - Energy 
+  - Energy 
+  - Energy 
+  - Energy 
+  - Energy 
+  - Energy 
+  - Energy 
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Livestock
+  - Livestock
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Grains & Oilseeds
+  - Livestock 
+  - Livestock 
+  - Livestock 
+  - Livestock 
+  - Metals
+  - Metals
+  - Metals
+  - Metals
+  - Metals
+  - Metals
+  - Metals
+  - Metals
+  - Metals
+  - Metals
+  - Metals
+  - Metals
+  - Softs
+  - Softs
+  - Softs
+  - Softs
+  - Softs
+  - Energy
+  - Softs
+  - Livestock
+  - Softs
+names_lst_hp:
+  - Brent Crude Oil
+  - Gasoline
+  - WTI Crude Oil
+  - Heating Oil
+  - Natural Gas
+  - Propane
+  - Unlead. Gasoline
+  - Canola
+  - Palm Oil
+  - Butter
+  - Cheese
+  - Oats
+  - Rough Rice
+  - Corn
+  - Soybean Meal
+  - Soybean Oil
+  - Soybeans
+  - Wheat (SRW)
+  - Wheat (HRW)
+  - Feeder Cattle
+  - Lean Hogs
+  - Live Cattle
+  - Pork Bellies
+  - Aluminium
+  - Cobalt
+  - Copper
+  - Gold
+  - Palladium
+  - Platinum
+  - Silver
+  - Lead
+  - Nickel
+  - Tin
+  - Zinc
+  - Cocoa
+  - Coffee
+  - Cotton
+  - Orange Juice
+  - Sugar
+  - Ethanol
+  - Lumber
+  - Milk

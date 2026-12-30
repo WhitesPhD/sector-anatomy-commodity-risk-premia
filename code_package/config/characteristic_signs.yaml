@@ -1,0 +1,183 @@
+# Orientation of each characteristic.
+#
+# `sign` multiplies the signal before the tercile sort, so that the high tercile, and with it
+# the long leg of the high-minus-low portfolio, holds the commodities the characteristic's
+# source study predicts earn the higher return. The same sign applies to all three
+# constructions (unadjusted, sector-wide, sector-adjusted) of a characteristic.
+#
+# The key is the characteristic's name in Data/commodity_panel.h5; `paper_name` is a
+# descriptive name.
+CAPM_alpha:
+  paper_name: capm_alpha
+  sign: 1
+VaR_CF:
+  paper_name: var_cornish_fisher
+  sign: 1
+abn_turn:
+  paper_name: abnormal_turnover
+  sign: 1
+bab:
+  paper_name: betting_against_beta
+  sign: -1
+bac:
+  paper_name: betting_against_correlation
+  sign: -1
+basis:
+  paper_name: basis
+  sign: -1  # basis = ln(F2/F1): backwardation (low basis) is the long leg
+basis_mom:
+  paper_name: basis_momentum
+  sign: 1
+chg_6m_mom:
+  paper_name: change_6m_momentum
+  sign: 1
+co_kurt:
+  paper_name: co_kurtosis
+  sign: -1
+co_skew:
+  paper_name: co_skewness
+  sign: 1
+coefvar:
+  paper_name: coeff_of_variation
+  sign: 1
+coefvar_turn:
+  paper_name: coeff_var_turnover
+  sign: 1
+coefvar_vol:
+  paper_name: coeff_var_dollar_trading_volume
+  sign: 1
+de_trend_turn:
+  paper_name: de_trended_turnover
+  sign: 1
+delay:
+  paper_name: delay
+  sign: 1
+dimson_beta:
+  paper_name: dimson_beta
+  sign: -1
+downside_beta:
+  paper_name: downside_beta
+  sign: -1
+growth_oi:
+  paper_name: growth_rate_open_interest
+  sign: 1
+hedging_press:
+  paper_name: hedging_pressure
+  sign: 1
+idio_skew:
+  paper_name: idiosyncratic_skewness
+  sign: 1
+idio_vol:
+  paper_name: idiosyncratic_volatility_capm
+  sign: 1
+illiq:
+  paper_name: illiquidity
+  sign: 1
+infl_beta:
+  paper_name: inflation_beta
+  sign: -1
+info_discret:
+  paper_name: information_discreteness
+  sign: 1
+kurtosis:
+  paper_name: kurtosis
+  sign: -1
+lt_reversal:
+  paper_name: long_term_reversal
+  sign: 1
+mkt_beta:
+  paper_name: market_beta
+  sign: 1
+mkt_corr:
+  paper_name: market_correlation
+  sign: 1
+mom_12:
+  paper_name: mom_12
+  sign: 1
+mom_12_7:
+  paper_name: mom_12_7
+  sign: 1
+mom_24:
+  paper_name: mom_24
+  sign: 1
+mom_2_1:
+  paper_name: mom_2_1
+  sign: 1
+mom_3:
+  paper_name: mom_3
+  sign: 1
+mom_36:
+  paper_name: mom_36
+  sign: 1
+mom_6:
+  paper_name: mom_6
+  sign: 1
+mom_60:
+  paper_name: mom_60
+  sign: 1
+mom_9:
+  paper_name: mom_9
+  sign: 1
+mom_high_vol:
+  paper_name: momentum_high_volume
+  sign: 1
+net_trading:
+  paper_name: net_trading
+  sign: 1
+rel_basis:
+  paper_name: relative_basis
+  sign: 1
+resid_mom_12m:
+  paper_name: residual_momentum_12m
+  sign: 1
+resid_mom_6m:
+  paper_name: residual_momentum_6m
+  sign: 1
+seasonality:
+  paper_name: seasonality
+  sign: 1
+semi_dev:
+  paper_name: semi_deviation
+  sign: 1
+skew:
+  paper_name: skewness
+  sign: 1
+spec_pressure:
+  paper_name: speculative_pressure
+  sign: 1
+system_tail_risk:
+  paper_name: systematic_tail_risk
+  sign: 1
+tail_risk:
+  paper_name: tail_risk
+  sign: 1
+turnover:
+  paper_name: turnover
+  sign: 1
+usd_beta:
+  paper_name: usd_beta
+  sign: -1
+value:
+  paper_name: value
+  sign: 1
+vix_beta:
+  paper_name: vix_beta
+  sign: -1
+vol_trend:
+  paper_name: volume_trend
+  sign: 1
+vol_vola:
+  paper_name: volume_volatility
+  sign: 1
+volatility:
+  paper_name: volatility
+  sign: 1
+volume:
+  paper_name: dollar_trading_volume
+  sign: 1
+weeks_52high:
+  paper_name: weeks_52_high
+  sign: 1
+zero_days:
+  paper_name: zero_trading_days
+  sign: 1

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+Data/commodity_panel.h5
+Data/cftc_monthly_positions.csv
+Latex/

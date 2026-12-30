@@ -1,0 +1,51 @@
+# Units of the underlying per futures contract, used to convert trading volume in contracts
+# into dollar volume: dollar volume = settlement price (USD per unit) x contracts x units.
+# A commodity with null has no dollar volume.
+
+units_per_contract:
+  Brent Crude Oil: 1000        # barrels
+  Gasoline: 100                # metric tonnes
+  WTI Crude Oil: 1000          # barrels
+  Heating Oil: 42000           # gallons
+  Natural Gas: 10000           # MMBtu
+  Propane: 42000               # gallons
+  Unlead. Gasoline: 42000      # gallons
+  Canola: 20                   # metric tonnes
+  Palm Oil: 25                 # metric tonnes
+  Butter: null
+  Cheese: 20000                # pounds
+  Oats: 5000                   # bushels
+  Rough Rice: 2000             # hundredweight
+  Corn: 5000                   # bushels
+  Soybean Meal: 100            # short tons
+  Soybean Oil: 60000           # pounds
+  Soybeans: 5000               # bushels
+  Wheat (SRW): 5000            # bushels
+  Wheat (HRW): 5000            # bushels
+  Barley: null
+  Cottonseed: null
+  Feeder Cattle: 50000         # pounds
+  Lean Hogs: 40000             # pounds
+  Live Cattle: 40000           # pounds
+  Pork Bellies: 40000          # pounds
+  Aluminium: 25                # metric tonnes
+  Cobalt: null
+  Copper: 25000                # pounds
+  Gold: 100                    # troy ounces
+  Palladium: 100               # troy ounces
+  Platinum: 50                 # troy ounces
+  Silver: 5000                 # troy ounces
+  Iron Ore: 100                # metric tonnes
+  Lead: 25                     # metric tonnes
+  Nickel: 6                    # metric tonnes
+  Tin: 5                       # metric tonnes
+  Zinc: 25                     # metric tonnes
+  Cocoa: 10                    # metric tonnes
+  Coffee: 37500                # pounds
+  Cotton: 50000                # pounds
+  Orange Juice: 15000          # pounds
+  Sugar: 112000                # pounds
+  Ethanol: 29000               # gallons
+  Lumber: null
+  Milk: 2000                   # hundredweight
+  Rubber: 5000                 # kilograms
